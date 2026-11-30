@@ -1,5 +1,7 @@
 # JSNetworkCorp Portfolio
 
+> 대표 포트폴리오는 **[tomtomjskim.github.io](https://tomtomjskim.github.io/)** 입니다. 이 저장소는 `portfolio.jsnetworkcorp.com` 화면 구현과 배포 템플릿을 담습니다.
+
 **Career facts, technical case studies, and public engineering evidence — kept separate on purpose.**
 
 이 repository는 경력 내용을 한 문서에 길게 쌓는 곳이 아니라, 채용 과정의 서로 다른 질문에 서로 다른 surface로 답하기 위한 public-safe portfolio입니다.
